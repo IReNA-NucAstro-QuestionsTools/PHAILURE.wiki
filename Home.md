@@ -1,3 +1,5 @@
+PHysicists Attempting sImuLations Under a Restrictive Environment (PHAILURE)
+
 Hopefully, we will look into the s-process waiting points, specifically at N=50. We plan to change the reaction rates of the nuclei of this waiting point to determine how this changes the process.
 
 
