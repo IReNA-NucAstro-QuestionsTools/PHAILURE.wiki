@@ -16,12 +16,29 @@ Similarly, increasing the <sup>13</sup>C abundance by a factor of 3 and decreasi
 
 https://github.com/user-attachments/assets/710034df-926a-42e9-8742-5203b812bc27
 
-It is easy to see that when the initial abundance of <sup>13</sup>C increases, the final abundance of high A nuclei also increases, however the reaction pathway does not substantially differ between different abundances.
-
 <br>
 
-10x
+The following reaction network is the same calculation, scaled by a factor of 10:
 
 https://github.com/user-attachments/assets/db7e89cc-d727-46f5-9ebe-10faa6329426
 
 
+It is easy to see that when the initial abundance of <sup>13</sup>C increases, the final abundance of high A nuclei also increases, however the reaction pathway does not substantially differ between different abundances.
+
+<br>
+
+Now, the same network calculation, scaled by a factor of 1/2:
+
+https://github.com/user-attachments/assets/59ab2b36-9527-42b5-b4a1-724c141cae92
+
+
+<br>
+
+And again, the same calculation, scaled by a faction of 1/3:
+
+https://github.com/user-attachments/assets/bc53b792-3392-4bf7-8188-578184d06ece
+
+
+<br>
+
+The figure below shows the differences in abundance for a given starting abundance of <sup>13</sup>C:
