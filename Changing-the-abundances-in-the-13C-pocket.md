@@ -1,9 +1,13 @@
+##Starting Simulation
+
 Running the Example_AGB_cescutti.par parameter file gives the following network:
 
 https://github.com/user-attachments/assets/5d3cb9f6-7641-4d30-bd90-429c0b608d7b
 
 
 <br>
+
+##Increasing <sup>13</sup>C Abundance
 To compare, we raised the initial abundance of <sup>13</sup>C by a factor of 2. Mass had to be conserved in the input file, and so each abundance must sum to 1. To account for this change, we decreased the <sup>12</sup>C abundance by the same amount the <sup>13</sup>C abundance was increased. This was chosen because <sup>12</sup>(p, γ)<sup>13</sup>C reaction necessitates that a higher <sup>13</sup>C abundance also correlates to a lower <sup>12</sup>C abundance. The reaction network for this change is shown below:
 
 
@@ -27,6 +31,7 @@ It is easy to see that when the initial abundance of <sup>13</sup>C increases, t
 
 <br>
 
+##Decreasing <sup>13</sup> Abundance
 Now, the same network calculation, scaled by a factor of 1/2:
 
 https://github.com/user-attachments/assets/59ab2b36-9527-42b5-b4a1-724c141cae92
