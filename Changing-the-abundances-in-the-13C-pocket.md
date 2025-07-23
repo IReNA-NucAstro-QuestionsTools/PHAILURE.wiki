@@ -20,3 +20,8 @@ It is easy to see that when the initial abundance of <sup>13</sup>C increases, t
 
 <br>
 
+10x
+
+https://github.com/user-attachments/assets/db7e89cc-d727-46f5-9ebe-10faa6329426
+
+
