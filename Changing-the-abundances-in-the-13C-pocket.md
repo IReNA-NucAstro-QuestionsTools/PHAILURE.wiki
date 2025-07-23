@@ -10,3 +10,7 @@ https://github.com/user-attachments/assets/784fc284-c671-42e5-9827-c1bf9ce91fd3
 <br>
 Similarly, increasing the <sup>13</sup>C abundance by a factor of 3 and decreasing the <sup>12</sup>C abundance by the same amount gives the following reaction network:
 
+https://github.com/user-attachments/assets/4fcdcbfa-883c-4bae-8344-23cb530e81b4
+
+<br>
+
