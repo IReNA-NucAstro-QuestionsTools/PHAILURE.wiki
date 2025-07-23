@@ -16,7 +16,7 @@ Similarly, increasing the <sup>13</sup>C abundance by a factor of 3 and decreasi
 
 https://github.com/user-attachments/assets/710034df-926a-42e9-8742-5203b812bc27
 
-It is easy to see that when the initial abundance of <sup>13</sup>C increases, the final abundance of high A nuclei also increases.
+It is easy to see that when the initial abundance of <sup>13</sup>C increases, the final abundance of high A nuclei also increases, however the reaction pathway does not substantially differ between different abundances.
 
 <br>
 
