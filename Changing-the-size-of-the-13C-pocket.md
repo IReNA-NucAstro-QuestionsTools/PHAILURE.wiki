@@ -1,4 +1,7 @@
 ## Why change the pocket size?
+
+We don't know how the large amount of 13C is produced inside the star. This is a numerical method to add 13C into the simulations; therefore, it is very uncertain (exactly, it is one of the most significant uncertainties affecting predictions of the s process): the method how we add the pocket, the size of the pocket, the shape of pocket, the mixing scheme, etc. We can't change anything but the pocket size, and test how the abundance predictions of the WinNet depend on the uncertainty of the 13C-pocket.
+
 The size of the pocket (or the abundance of <sup>13</sup>C) determines the amount of the neutron-producing reaction in contact with other reaction seed components. While changing the pocket size should not change the reaction pathway or the reaction rate substantially, it should change the abundances of s-process nuclei throughout the network. We are varying the pocket size as a method to determine how sensitive the final abundances are to these changes. 
 
 ## Starting Simulation
