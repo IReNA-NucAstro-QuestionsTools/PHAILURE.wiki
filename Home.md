@@ -20,6 +20,7 @@ https://github.com/user-attachments/assets/d6ac39ac-92b6-4c67-a8a3-374ce8cfcb1e
 
 As expected, the reaction pathway does not change at all. In addition, the abundance fraction favors toward the higher A species, as expected when changing the initial <sup>13</sup>C abundance. While changing the reaction rate on its own under-predicts the abundance of high A species, when run in combination with an elevated initial <sup>13</sup>C abundance, the effect of raising the initial abundance supersedes that of changing the reaction rate, and the high A elements are overproduced with respect to the initial calculation. A more detailed analysis of each change in isolation can be found in respective pages.
 
+Further places of study for this project would be to (1) more dramatically change the reaction rates by scaling the rates by a large constant factor and (2) modify the reaction rates for any other neutron poisons. Including the thermal pulse (TP) portion of the AGB simulation alongside the 13C pocket would also be interesting, but due to time constraints, the TP portion was ignored from this project.
 
 - Reichert, M. et. al. "The Nuclear Reaction Network WinNet." ApJ 268(2), 28 (2023).
 - Cescutti, G. et. al. "Uncertainties in s-process nucleosynthesis in low-mass stars determined
