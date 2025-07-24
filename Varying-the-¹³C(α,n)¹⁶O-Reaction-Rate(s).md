@@ -53,7 +53,7 @@ https://github.com/user-attachments/assets/0596c3e6-da3b-4eb6-b528-048a76f0522a
 ### Step 3: Plotting the Four Networks for Comparisons
 A separate Jupyter notebook using pandas and dataframes was developed in order to perform a direct comparison of the reaction rates on the final abundances. The following figure shows the two extreme regions of mass number, zoomed in for ease of viewing. 
 
-<img width="1440" height="576" alt="allFourRates_zoomed_panel" src="https://github.com/user-attachments/assets/e6a50e08-cb1d-4872-9aee-12f641d2a42f" />
+<img width="1400" height="500" alt="allFourRates_zoomed_panel" src="https://github.com/user-attachments/assets/e6a50e08-cb1d-4872-9aee-12f641d2a42f" />
 
 It is easy to see the effect on the A = 13 region of the chart when the ¹³C(α,n)¹⁶O / ¹⁶O(n,α¹³C rate(s) varied; however, the majority of the lower-A isotopes were fairly consistent across models. The high-A nuclei do show slight model-dependent fluctuations, but nothing that is of huge consequence. This makes sense to us, because all we have modified on this portion of the project so far is the rate of consumption (or production) of 13C rather than the initial abundance. 
 
