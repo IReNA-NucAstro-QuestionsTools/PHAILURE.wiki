@@ -1,3 +1,7 @@
+- The WinNet example run simulates only one interpulse period of between the sixth and the seventh thermal pulses, while the Monash code runs through the whole evolution of the stars, including 28 thermal pulse circles. 
+- The WinNet example run only calculates the abundances in the intershell, i.e. provides us pure s-process material, while the Monash code dredge-up the material of the intershell to the surface.
+- Although both model use solar abundances, but not from the same source: WinNet and Monash take the abundances from Grevesse & Noels, (1993) and Asplund et. al., (2009), respectively.
+
 $X_\mathrm{^{13}C}$ = 1.95 $\times$ $10^{-2}$:
 <img width="800" height="600" alt="monwin" src="https://github.com/user-attachments/assets/17d201f4-ca2b-442c-96c0-befd721ef7ec" />
 
