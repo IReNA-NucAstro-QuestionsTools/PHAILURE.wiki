@@ -14,7 +14,7 @@ The paper references are included
 
 ## Relevant WinNet Files
 
-## Literature Review / References
+## Literature Review / References (also on main page)
 - Reichert, M. et. al. "The Nuclear Reaction Network WinNet." ApJ 268(2), 28 (2023).
 - Cescutti, G. et. al. "Uncertainties in s-process nucleosynthesis in low-mass stars determined
 from Monte Carlo variations." MNRAS 478, 4101–4127 (2018).
