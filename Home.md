@@ -23,3 +23,4 @@ _efforts are underway to reduce this value using a new Monte Carlo–based, Baye
 https://github.com/user-attachments/assets/da88020e-2d61-4140-9731-acad4a94e28b
 
 ### Literature Review 
+Our work builds on that of Cescutti et. al (2018, arXiv). This work looked at s-process isotopic abundances in a <sup>13</sup>C pocket to determine uncertainties in both neutron capture and beta-decay rates. Cescutti found that beta-decay rates had the most impact around branching points and neutron capture rates on <sup>56</sup>Fe, <sup>64</sup>Ni, and <sup>138</sup>Ba. Cescutti et. al (2018, RAS) goes into more detail about the methods to determine the effects of these neutron capture rates on the overall reaction network. In this study, each rate was changed in mass instead of being changed one at a time. To support this work, we changed certain reaction rates individually and also examined the impact of the size of the pocket.
