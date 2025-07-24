@@ -24,3 +24,17 @@ https://github.com/user-attachments/assets/da88020e-2d61-4140-9731-acad4a94e28b
 
 ### Literature Review 
 Our work builds on that of Cescutti et. al (2018, arXiv). This work looked at s-process isotopic abundances in a <sup>13</sup>C pocket to determine uncertainties in both neutron capture and beta-decay rates. Cescutti found that beta-decay rates had the most impact around branching points and neutron capture rates on <sup>56</sup>Fe, <sup>64</sup>Ni, and <sup>138</sup>Ba. Cescutti et. al (2018, RAS) goes into more detail about the methods to determine the effects of these neutron capture rates on the overall reaction network. In this study, each rate was changed in mass instead of being changed one at a time. To support this work, we changed certain reaction rates individually and also examined the impact of the size of the pocket.
+
+- Reichert, M. et. al. "The Nuclear Reaction Network WinNet." ApJ 268(2), 28 (2023).
+- Cescutti, G. et. al. "Uncertainties in s-process nucleosynthesis in low-mass stars determined
+from Monte Carlo variations." MNRAS 478, 4101–4127 (2018).
+- Cescutti, G. & Matteucci, F. "Impact of AGB Stars on the Chemical Evolution
+of Neutron-Capture Elements." Universe 2022 8, 173 (2022).
+- Szányi, B. et. al. "Impact of T- and ρ-dependent decay rates and new (n,γ)
+cross-sections on the s process in low-mass asymptotic giant
+branch stars." A&A, 697, A48 (2025).
+- Caughlan, G. R. "Thermonuclear Reaction Rates V." ADNDT 40, 283 (1988).
+- Angulo, C. "A compilation of charged-particle induced thermonuclear reaction rates." Nuclear Physics, A656, 3-183 (1999).
+- Heil et. al. "The 13C(α, n) reaction and its role as a neutron source for the s process." PRC78, 025803 (2008).
+- Guo et. al. "NEW DETERMINATION OF THE 13C(α,n)16O REACTION RATE AND ITS INFLUENCE ON THE s-PROCESS NUCLEOSYNTHESIS IN AGB STARS." ApJ 756 193 (2012)
+- JINA Reaclib database: [Cyburt et al., ApJS 189 (2010) 240](http://iopscience.iop.org/0067-0049/189/1/240).
