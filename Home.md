@@ -10,9 +10,11 @@ When an AGB star above 3 $\mathrm{M_{\odot}}$ begins to thermally pulse and reac
 Our work builds on that of Cescutti et. al (2018). This work looked at s-process isotopic abundances in a <sup>13</sup>C pocket to determine uncertainties in both neutron capture and beta-decay rates. Cescutti found that beta-decay rates had the most impact around branching points and neutron capture rates on <sup>56</sup>Fe, <sup>64</sup>Ni, and <sup>138</sup>Ba. In this study, each rate was changed in mass instead of being changed one at a time. To support this work, we changed certain reaction rates individually and also examined the impact of the size of the pocket. Varying the <sup>13</sup>C($\mathrm{\alpha}$,n) rate determines what fraction of <sup>13</sup>C burns during the interpulse period. In addition, the pocket size is very uncertain: $N_\mathrm{n}$ (neutron density) $\sim$ $\frac{X(13C)}{X(56Fe)}$. A higher $N_\mathrm{n}$ results in higher $\tau$ (neutron exposure) = $\int N_n v_{th} dt$, and higher $\tau$ shifts the abundance peak towards heavier isotopes.
 
 ## Results
-### Our first simulation: simulating the <sup>13</sup>C pocket of a thermally-pulsing AGB star in WinNet
+To show how this reaction calculation changes, we first present the preliminary network calculation with standard reaction rates and abundances:
 
 https://github.com/user-attachments/assets/da88020e-2d61-4140-9731-acad4a94e28b
+
+More in-depth individual changes can be reviewed under their respective changes. Here, we present the most dramatic change to the network calculation, which includes an increase to the <sup>13</sup>C abundance by a factor of 3 and using the JINA Reaclib rate found in cf88. This reaction rate (outlined in more detail in the "Varying the <sup>13</sup>C(α,n)<sup>16</sup>O Reaction Rate(s)" page) resulted in the most drastic network change from the network we were given, in addition to also being the oldest reaction rate used. The resulting network calculation is as follows:
 
 https://github.com/user-attachments/assets/d6ac39ac-92b6-4c67-a8a3-374ce8cfcb1e
 
