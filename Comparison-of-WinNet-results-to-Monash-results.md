@@ -4,7 +4,7 @@
 - Both codes use JINA reaclib fits, therefore e.g. the same decay rates, but there are some key differences:
    - WinNet uses 'gl12' labelled fit for 13C(a,n), while Monash uses 'il10' fit based on Iliadis et al. (2010).
    - WinNet uses 'ks03' labelled fits (based on the KaDoNiS database v0.3) for (n,gamma) reaction, while Monash uses 'ka02' labelled fits (based on the KaDoNiS database v0.2).
-- The inclusion and the size of the 13C pocket: In the WinNet example run, we change the pocket size with changing the mass fraction of 13C. In Monash code, the protons from the envelope are partially mixed at the end of each TDU down to a mass extent in the intershell denoted by $M_{\mathrm{PMZ}}$, using an exponential profile.
+- The inclusion and the size of the ^{13}C pocket: In the WinNet example run, we change the pocket size with changing the mass fraction of 13C. In Monash code, the protons from the envelope are partially mixed at the end of each TDU down to a mass extent in the intershell denoted by $M_{\mathrm{PMZ}}$, using an exponential profile.
 
 $X_\mathrm{^{13}C}$ = 1.95 $\times$ $10^{-2}$:
 <img width="800" height="600" alt="monwin" src="https://github.com/user-attachments/assets/17d201f4-ca2b-442c-96c0-befd721ef7ec" />
