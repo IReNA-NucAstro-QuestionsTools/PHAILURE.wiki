@@ -4,7 +4,7 @@
 - **Nuclear input.** Both codes use JINA reaclib fits, therefore, e.g. the same decay rates, but there are some key differences:
    - WinNet uses 'gl12' labelled fit for $^{13}C(\alpha,n)$, while Monash uses 'il10' fit based on Iliadis et al. (2010).
    - WinNet uses 'ks03' labelled fits (based on the KaDoNiS database v0.3) for (n,gamma) reaction, while Monash uses 'ka02' labelled fits (based on the KaDoNiS database v0.2).
-- **Inclusion and size of the $^{13}C$ pocket. **In the WinNet example run, we change the pocket size with changing the mass fraction of $^{13}C$, i.e. this fraction is the same in the whole region. In Monash code, the protons from the envelope are partially mixed at the end of each TDU down to a mass extent in the intershell denoted by $M_{\mathrm{PMZ}}$, using an exponential profile. In this model, $M_{\mathrm{PMZ}}$ = 2 $\times$ $10^{-3}$, which corresponds to $X_\mathrm{^{13}C}$ = 2.60 $\times$ $10^{-2}$ in WinNet model.
+- **Inclusion and size of the $^{13}C$ pocket.** In the WinNet example run, we change the pocket size with changing the mass fraction of $^{13}C$, i.e. this fraction is the same in the whole region. In Monash code, the protons from the envelope are partially mixed at the end of each TDU down to a mass extent in the intershell denoted by $M_{\mathrm{PMZ}}$, using an exponential profile. In this model, $M_{\mathrm{PMZ}}$ = 2 $\times$ $10^{-3}$, which corresponds to $X_\mathrm{^{13}C}$ = 2.60 $\times$ $10^{-2}$ in WinNet model.
 
 $X_\mathrm{^{13}C}$ = 1.95 $\times$ $10^{-2}$:
 <img width="800" height="600" alt="monwin" src="https://github.com/user-attachments/assets/17d201f4-ca2b-442c-96c0-befd721ef7ec" />
