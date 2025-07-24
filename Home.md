@@ -18,6 +18,7 @@ More in-depth individual changes can be reviewed under their respective changes.
 
 https://github.com/user-attachments/assets/d6ac39ac-92b6-4c67-a8a3-374ce8cfcb1e
 
+As expected, the reaction pathway does not change at all. In addition, the abundance fraction favors toward the higher A species.
 
 
 - Reichert, M. et. al. "The Nuclear Reaction Network WinNet." ApJ 268(2), 28 (2023).
