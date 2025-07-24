@@ -2,7 +2,5 @@
 
 <details>
   <summary>Click to expand</summary>
-  :P
+  ![Demo](https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif)
 </details>
-
-![Demo](https://giphy.com/gifs/mrw-crush-name-FnsbzAybylCs8)
