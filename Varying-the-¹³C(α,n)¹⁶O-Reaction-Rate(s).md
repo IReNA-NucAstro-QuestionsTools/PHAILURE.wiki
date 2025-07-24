@@ -57,6 +57,8 @@ A separate Jupyter notebook using pandas and dataframes was developed in order t
 
 It is easy to see the effect on the A = 13 region of the chart when the ¹³C(α,n)¹⁶O / ¹⁶O(n,α¹³C rate(s) varied; however, the majority of the lower-A isotopes were fairly consistent across models. The high-A nuclei do show slight model-dependent fluctuations, but nothing that is of huge consequence. This makes sense to us, because all we have modified on this portion of the project so far is the rate of consumption (or production) of 13C rather than the initial abundance. 
 
+The most interesting thing to note is that the oldest data (cf88, from 1988) is also the rate that had the most significant change: relative under-production of high-A isotopes compared to the newer models. 
+
 ### Step 4: Putting It All Together: Initial Abundances and Reaction Rates
 
 ## Results: Movies and Plots
