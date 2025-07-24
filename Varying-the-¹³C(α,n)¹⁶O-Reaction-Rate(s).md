@@ -51,7 +51,7 @@ hd08:
 https://github.com/user-attachments/assets/0596c3e6-da3b-4eb6-b528-048a76f0522a
 
 ### Step 3: Plotting the Four Networks for Comparisons
-A separate Jupyter notebook using pandas and dataframes was developed in order to perform a direct comparison of the reaction rates on the final abundances. The following figure shows the two extreme regions of mass number, zoomed in for ease of viewing. 
+A separate Jupyter notebook (.ipynb file and relevant .dat files included in this repository) using pandas and dataframes was developed in order to perform a direct comparison of the reaction rates on the final abundances. The following figure shows the two extreme regions of mass number, zoomed in for ease of viewing. 
 
 <img width="1400" height="500" alt="allFourRates_zoomed_panel" src="https://github.com/user-attachments/assets/e6a50e08-cb1d-4872-9aee-12f641d2a42f" />
 
