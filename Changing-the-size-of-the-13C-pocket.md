@@ -1,3 +1,6 @@
+## Why change the pocket size?
+The size of the pocket (or the abundance of <sup>13</sup>C) determines the amount of the neutron-producing reaction in contact with other reaction seed components. While changing the pocket size should not change the reaction pathway or the reaction rate substantially, it should change the abundances of s-process nuclei throughout the network. We are varying the pocket size as a method to determine how sensitive the final abundances are to these changes. 
+
 ## Starting Simulation
 
 Running the Example_AGB_cescutti.par parameter file gives the following network:
@@ -8,7 +11,7 @@ https://github.com/user-attachments/assets/5d3cb9f6-7641-4d30-bd90-429c0b608d7b
 <br>
 
 ## Increasing <sup>13</sup>C Abundance
-To compare, we raised the initial abundance of <sup>13</sup>C by a factor of 2. Mass had to be conserved in the input file, and so each abundance must sum to 1. To account for this change, we decreased the <sup>12</sup>C abundance by the same amount the <sup>13</sup>C abundance was increased. This was chosen because <sup>12</sup>C(p, γ)<sup>13</sup>C reaction necessitates that a higher <sup>13</sup>C abundance also correlates to a lower <sup>12</sup>C abundance. The reaction network for this change is shown below:
+To compare, we raised the initial abundance of <sup>13</sup>C by a factor of 2. Mass had to be conserved in the input file, and so each abundance must sum to 1. To account for this change, we decreased the <sup>12</sup>C abundance by the same amount the <sup>13</sup>C abundance was increased. This was chosen because <sup>12</sup>C(n, γ)<sup>13</sup>C reaction necessitates that a higher <sup>13</sup>C abundance also correlates to a lower <sup>12</sup>C abundance. The reaction network for this change is shown below:
 
 
 https://github.com/user-attachments/assets/be2938ed-a1ac-4240-8277-9580b847fedc
