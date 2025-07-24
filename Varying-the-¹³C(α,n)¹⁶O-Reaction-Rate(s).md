@@ -32,6 +32,7 @@ hd08:
 <img width="400" height="300" alt="sprocess_abundances_hd08" src="https://github.com/user-attachments/assets/8dc21928-d171-4487-bb91-6b0ce2480fed" />
 
 #### 2(b): creating the movie
+The four models were then converted into four different 
 
 #### 2(c): any important modifications to note
 
