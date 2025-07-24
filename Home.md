@@ -5,7 +5,9 @@
 
 The competition between $\beta$-decay lifetimes and neutron capture cross sections affects the final nucleosynthesis abundances. When the series of slow neutron captures along a stable isotopic chain reaches a very long-lived, yet unstable, nucleus, the direction of propagation after this nucleus is highly sensitive to the neutron capture rates and the neutron flux of the environment. These are called 'waiting points' or 'branching points'.
 
-Hopefully, we will look into the s-process waiting points, specifically at N=50. We plan to change the reaction rates of the nuclei of this waiting point to determine how this changes the process.
+When an AGB star above 3 $\mathrm{M_{\odot}}$ begins to thermally pulse and reaches temperatures above 300 MK, it is possible to ignite the $\mathrm{^{22}Ne(\alpha,n)^{25}Mg}$ reaction in the He shell. In the H shell, the $\mathrm{^{13}C(\alpha,n)^{16}O}$ reaction provides substantial free neutrons for use during the s-process. However, this reaction does not occur enough to match observations of stellar neutron flux, and the <sup>14</sup>N(n,p)<sup>14</sup>C reaction is a neutron poison. To solve this problem, a partial mixing zone (PMZ) was proposed to introduce hydrogen from the H-burning layer to <sup>12</sup>C, which triggers the reaction pathway <sup>12</sup>C(p,γ)<sup>13</sup>N(β)+)<sup>13</sup>C. This PMZ is often referred to as the <sup>13</sup>C pocket. ***What is the source on this?***
+
+Our work builds on that of Cescutti et. al (2018, arXiv). This work looked at s-process isotopic abundances in a <sup>13</sup>C pocket to determine uncertainties in both neutron capture and beta-decay rates. Cescutti found that beta-decay rates had the most impact around branching points and neutron capture rates on <sup>56</sup>Fe, <sup>64</sup>Ni, and <sup>138</sup>Ba. Cescutti et. al (2018, RAS) goes into more detail about the methods to determine the effects of these neutron capture rates on the overall reaction network. In this study, each rate was changed in mass instead of being changed one at a time. To support this work, we changed certain reaction rates individually and also examined the impact of the size of the pocket.
 
 Motivation + Conclusion: 
 
@@ -21,9 +23,6 @@ _efforts are underway to reduce this value using a new Monte Carlo–based, Baye
 ### Our first simulation: simulating the <sup>13</sup>C pocket of a thermally-pulsing AGB star in WinNet
 
 https://github.com/user-attachments/assets/da88020e-2d61-4140-9731-acad4a94e28b
-
-### Literature Review 
-Our work builds on that of Cescutti et. al (2018, arXiv). This work looked at s-process isotopic abundances in a <sup>13</sup>C pocket to determine uncertainties in both neutron capture and beta-decay rates. Cescutti found that beta-decay rates had the most impact around branching points and neutron capture rates on <sup>56</sup>Fe, <sup>64</sup>Ni, and <sup>138</sup>Ba. Cescutti et. al (2018, RAS) goes into more detail about the methods to determine the effects of these neutron capture rates on the overall reaction network. In this study, each rate was changed in mass instead of being changed one at a time. To support this work, we changed certain reaction rates individually and also examined the impact of the size of the pocket.
 
 - Reichert, M. et. al. "The Nuclear Reaction Network WinNet." ApJ 268(2), 28 (2023).
 - Cescutti, G. et. al. "Uncertainties in s-process nucleosynthesis in low-mass stars determined
