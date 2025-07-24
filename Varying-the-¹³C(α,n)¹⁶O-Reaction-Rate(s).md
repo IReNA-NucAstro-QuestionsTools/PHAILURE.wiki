@@ -21,14 +21,15 @@ As noted previously, both the forward and reverse reaction rates for the product
 ### Step 2: Simulations with WinNet
 #### 2(a): Creating the Plots
 Because the TP portion of the AGB simulation was removed, the generic 'Plot_me.py' file that was created by running the simulation needed to be modified to remove any references to this data. Due to the fact that all three of our computers are Mac machines as well, some modifications were added to the script to make plots that could be saved outside of Docker rather than viewed live in the container. The generated plots compare the initial mass fraction to the final mass fractions generated (a) from WinNet to (b) from Cescutti et. al. (2018) data. For the four model parameters, these plots are shown below:
+
 cf88:
-<img width="420" height="310" alt="sprocess_abundances_cf88" src="https://github.com/user-attachments/assets/f5ff14d3-e961-4e55-add3-dd41a5672f05" />
+<img width="400" height="300" alt="sprocess_abundances_cf88" src="https://github.com/user-attachments/assets/f5ff14d3-e961-4e55-add3-dd41a5672f05" />
 nacr:
-<img width="420" height="310" alt="sprocess_abundances_nacr" src="https://github.com/user-attachments/assets/5787a596-cbc6-45f4-a8cb-61bee15f8ef3" />
+<img width="400" height="300" alt="sprocess_abundances_nacr" src="https://github.com/user-attachments/assets/5787a596-cbc6-45f4-a8cb-61bee15f8ef3" />
 gl12:
-<img width="420" height="310" alt="sprocess_abundances_gl12" src="https://github.com/user-attachments/assets/3faea141-0db0-4cff-a3ae-f2ffd91c634f" />
+<img width="400" height="300" alt="sprocess_abundances_gl12" src="https://github.com/user-attachments/assets/3faea141-0db0-4cff-a3ae-f2ffd91c634f" />
 hd08:
-<img width="420" height="310" alt="sprocess_abundances_hd08" src="https://github.com/user-attachments/assets/8dc21928-d171-4487-bb91-6b0ce2480fed" />
+<img width="400" height="300" alt="sprocess_abundances_hd08" src="https://github.com/user-attachments/assets/8dc21928-d171-4487-bb91-6b0ce2480fed" />
 
 #### 2(b): creating the movie
 
