@@ -8,18 +8,15 @@ As the abundances of 3 $\mathrm{M_{\odot}}$ $Z$ = 0.014 model available from Mon
    - WinNet uses 'ks03' labelled fits (based on the KaDoNiS database v0.3) for $\mathrm{(n,\gamma)}$ reaction, while Monash uses 'ka02' labelled fits (based on the KaDoNiS database v0.2).
 - **Inclusion and size of the $\mathbf{^{13}C}$ pocket.** In the WinNet example run, we change the pocket size with changing the mass fraction of $\mathrm{^{13}C}$, i.e. this fraction is the same in the whole region. In Monash code, the protons from the envelope are partially mixed at the end of each TDU down to a mass extent in the intershell denoted by $M_{\mathrm{PMZ}}$, using an exponential profile. In this model, $M_{\mathrm{PMZ}}$ = 2 $\times$ $10^{-3}$, which corresponds to $X_\mathrm{^{13}C}$ = 2.60 $\times$ $10^{-2}$ in WinNet model.
 
-To eliminate the above differences between models, we normalised the number abundances to the abundance of the unbranched _s_-only isotope $\mathrm{^{150}Sm}$
-
-
+To eliminate the above differences between models, we normalised the number abundances to the abundance of the unbranched _s_-only isotope $\mathrm{^{150}Sm}$. 
 
 $X_\mathrm{^{13}C}$ = 1.95 $\times$ $10^{-2}$:
 <img width="800" height="600" alt="monwin" src="https://github.com/user-attachments/assets/17d201f4-ca2b-442c-96c0-befd721ef7ec" />
 
-$X_\mathrm{^{13}C}$ = 2.60 $\times$ $10^{-2}$:
-<img width="800" height="600" alt="monwin2" src="https://github.com/user-attachments/assets/a8656dce-55f6-4067-9934-7ae8d3078585" />
+Conclusions:
 
-$X_\mathrm{^{13}C}$ = 2.40 $\times$ $10^{-2}$:
-<img width="800" height="600" alt="monwin3" src="https://github.com/user-attachments/assets/bcdefd1c-e7ca-4c3a-bbaa-67e1f9ab6729" />
+- Monash code only includes the relevant (328) isotopes for the _s_-process, instead of the huge network (2000 isotopes) of WinNet. Therefore there are a lot more blue dots than red ones. 
+- As abundances of the Monash model are the mix-up of initial composition and the _s_-process material, the iron peak isotopes are present to a larger extent than in the WinNet model.
+- The first and the second abundance peaks are higher in the WinNet model, which suggests that we can make the predictions of the two models closer if we increase the pocket size. The predictions of the two models are closest at around $X_\mathrm{^{13}C}$ = 2.30 $\times$ $10^{-2}$:
 
-$X_\mathrm{^{13}C}$ = 2.30 $\times$ $10^{-2}$:
 <img width="800" height="600" alt="monwin4" src="https://github.com/user-attachments/assets/7c3a7d0e-f79b-42d9-8f5e-a30bc98e5b4d" />
