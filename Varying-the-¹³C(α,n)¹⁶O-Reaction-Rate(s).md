@@ -15,8 +15,6 @@ Both the forward reaction rate ( ¹³C(α,n)¹⁶O , neutron production) and the
 ## Conclusions
 Further places of study for this project would be to (1) more dramatically change the reaction rates by scaling the rates by a dramatic constant factor and (2) modify as well the reaction rates for any neutron poisons. Including the thermal pulse portion of the AGB simulation alongside the 13C pocket would also be interesting, but due to time constraints, the TP portion was ignored from this project.
 
-## Relevant WinNet Codes / Files
-
 ## Literature Review / References (also on main page)
 - Reichert, M. et. al. "The Nuclear Reaction Network WinNet." ApJ 268(2), 28 (2023).
 - Cescutti, G. et. al. "Uncertainties in s-process nucleosynthesis in low-mass stars determined
