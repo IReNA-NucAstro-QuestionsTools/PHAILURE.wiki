@@ -19,9 +19,11 @@ The first step was to open the data file containing the reaction rates and manua
 As noted previously, both the forward and reverse reaction rates for the production of neutrons from 13C were modified. All four possible model libraries within REACLIB were used, independently, to observe the effects on the resulting network. 
 
 ### Step 2: Simulations with WinNet
-####2(a): creating the plots
-####2(b): creating the movie
-####2(c): any important modifications to note
+#### 2(a): creating the plots
+
+#### 2(b): creating the movie
+
+#### 2(c): any important modifications to note
 
 ### Step 3: Plotting the Four Networks for Comparisons
 
