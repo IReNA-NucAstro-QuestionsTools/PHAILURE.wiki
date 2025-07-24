@@ -18,7 +18,7 @@ More in-depth individual changes can be reviewed under their respective changes.
 
 https://github.com/user-attachments/assets/d6ac39ac-92b6-4c67-a8a3-374ce8cfcb1e
 
-As expected, the reaction pathway does not change at all. In addition, the abundance fraction favors toward the higher A species, as expected when changing the initial <sup>13</sup>C abundance. A major change is that this reaction network stalls significantly at the waiting points. While changing the reaction rate on its own under-predicts the abundance of high A species, when run in combination with an elevated initial <sup>13</sup>C abundance, the effect of raising the initial abundance supersedes that of changing the reaction rate, and the high A elements are overproduced with respect to the initial calculation. A more detailed analysis of each change in isolation can be found in respective pages.
+As expected, the reaction pathway does not change at all. In addition, the abundance fraction favors toward the higher A species, as expected when changing the initial <sup>13</sup>C abundance. While changing the reaction rate on its own under-predicts the abundance of high A species, when run in combination with an elevated initial <sup>13</sup>C abundance, the effect of raising the initial abundance supersedes that of changing the reaction rate, and the high A elements are overproduced with respect to the initial calculation. A more detailed analysis of each change in isolation can be found in respective pages.
 
 
 - Reichert, M. et. al. "The Nuclear Reaction Network WinNet." ApJ 268(2), 28 (2023).
