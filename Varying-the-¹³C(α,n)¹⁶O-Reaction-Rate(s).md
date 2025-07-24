@@ -25,7 +25,7 @@ As noted previously, both the forward and reverse reaction rates for the product
 
 ### Step 3: Plotting the Four Networks for Comparisons
 
-### Step 4: Combining the Two Changes: Modifications of Initial Abundances Alongside Reaction Rates
+### Step 4: Putting It All Together: Initial Abundances and Reaction Rates
 
 ## Results: Movies and Plots
 
