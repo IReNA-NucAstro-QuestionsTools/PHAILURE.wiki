@@ -14,6 +14,10 @@ Our work builds on that of Cescutti et. al (2018). This work looked at s-process
 
 https://github.com/user-attachments/assets/da88020e-2d61-4140-9731-acad4a94e28b
 
+https://github.com/user-attachments/assets/d6ac39ac-92b6-4c67-a8a3-374ce8cfcb1e
+
+
+
 - Reichert, M. et. al. "The Nuclear Reaction Network WinNet." ApJ 268(2), 28 (2023).
 - Cescutti, G. et. al. "Uncertainties in s-process nucleosynthesis in low-mass stars determined
 from Monte Carlo variations." MNRAS 478, 4101–4127 (2018).
