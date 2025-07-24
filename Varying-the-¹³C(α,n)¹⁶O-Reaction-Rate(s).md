@@ -57,12 +57,14 @@ A separate Jupyter notebook using pandas and dataframes was developed in order t
 
 It is easy to see the effect on the A = 13 region of the chart when the ¹³C(α,n)¹⁶O / ¹⁶O(n,α¹³C rate(s) varied; however, the majority of the lower-A isotopes were fairly consistent across models. The high-A nuclei do show slight model-dependent fluctuations, but nothing that is of huge consequence. This makes sense to us, because all we have modified on this portion of the project so far is the rate of consumption (or production) of 13C rather than the initial abundance. 
 
-The most interesting thing to note is that the oldest data (cf88, from 1988) is also the rate that had the most significant change: relative under-production of high-A isotopes compared to the newer models. 
+The most interesting thing to note is that the oldest data (cf88, from 1988) is also the rate that had the most significant change: relative under-production of high-A isotopes compared to the newer models. This rate is also the lowest of the four REACLIB database rates for the ¹³C(α,n)¹⁶O reaction, and having a lower rate of production of neutrons would result in a lower total abundance of heavier-mass nuclei.
 
 ### Step 4: Putting It All Together: Initial Abundances and Reaction Rates
+We decided next to combine the two variations we made to the WinNet AGB simulation (initial abundances and reaction rates). The goal here is to see how this would affect the final animation when compared to the initial, unmodified, example animation from WinNet. These movies are found on the home page of the Wiki, with an explanation as to the findings and conclusions drawn. Below is a plot showcasing the effect of changing the initial 13C abundance by a factor of 3x and 1/3x for the REACLIB model with the most deviation (cf88 from 1988). 
 
-## Results: Movies and Plots
+<img width="1440" height="576" alt="changeAbundance_cf88_zoomed" src="https://github.com/user-attachments/assets/35022a58-f76b-4c24-a000-8b26b0015063" />
 
+There is more obvious change at both extremes in mass number. When the initial abundance is tripled from the original value given by Cescutti et. al. (2018), we see that the s-process propagates towards higher abundances with heavier isotopes, which makes sense to us because the amount of neutrons present in the AGB environment increases and hence the neutron capture probability goes up. When the initial abundance is cut to a third of what it was originally, we see that the s-process does not generate as many high-A nuclei, which also makes sense using the inverse of the previous argument. 
 
 ## Conclusions
 This portion of the project confirmed what we expected: the rates reported in JINA-REACLIB do not cause significant variations in the s-process path. The higher-A nuclei have slight differences in their final abundances; however, these changes are minimal (within the same order of magnitude, as can be seen from Figure ##). What greatly impacted the final evolution of matter was changing both the rate and the initial 13C abundance, as can be seen from Figure ##. It can be concluded, therefore, that the particular initial density of matter in the stellar environment has a greater impact on the evolution of the s-process than the reaction rate variations for the primary production and destruction mechanisms of neutrons in AGB stars.
