@@ -17,7 +17,9 @@ https://github.com/user-attachments/assets/e2c655af-4044-415a-add4-a8a8b6723e17
 The reaction network only makes it to the N=82 shell closure and no further. Cool!
 <br>
 Here is the movie, including neutrino interactions.
+
 https://github.com/user-attachments/assets/c66e2a97-a5a2-4a48-a6c7-4e289d348c55
+
 Sean claims that there are no neutrino interactions in this, and that makes us sad. We love the neutrinos and we think they're doing their best. <3
 
 
