@@ -1,4 +1,5 @@
 ## Introduction: Why vary the rate?
+The ¹³C(α,n)¹⁶O reaction is the primary source of neutrons for the main s-process in AGB stars. Any changes to the initial conditions of the stellar matter, such as the abundances (see a previous subsection in this Wiki), affects the amount of matter we have to work with; any variation in the rates of neutron production will affect how efficiently these nuclei evolve along the s-process path. 
 
 ### Which rates were varied?
 Both the forward reaction rate ( ¹³C(α,n)¹⁶O ) and the reverse rate ( ¹⁶O(n,α)¹³C ) were modified in our simulations, using the JINA-REACLIB database. It is important to make sure that the monitored network of rates for alpha capture on ¹³C come from the same model library; otherwise, it would be difficult to conclude whether any changes came from the difference in rates or rather from other discrepancies in model structure. The original model of choice for WinNet was Guo et. al. (2012), nicknamed as 'gl12' in WinNet and JINA documentation, as well as the results referenced and shown on this page. A list of all four available reaction rate models for modifications were:
@@ -6,13 +7,15 @@ Both the forward reaction rate ( ¹³C(α,n)¹⁶O ) and the reverse rate ( ¹�
    * 'hd08' -- Heil et. al. (2008)
    * 'nacr' -- Angulo, C. (1999)
    * 'cf88' -- Caughlan, G. R. (1988)
-The paper references are included 
 
 ## Methodology: Modifying the WinNet Code
 
 ## Results: Movies and Plots
 
-## Relevant WinNet Files
+## Conclusions
+Further places of study for this project would be to (1) more dramatically change the reaction rates by scaling the rates by a dramatic constant factor and (2) modify as well the reaction rates for any neutron poisons. Including the thermal pulse portion of the AGB simulation alongside the 13C pocket would also be interesting, but due to time constraints, the TP portion was ignored from this project.
+
+## Relevant WinNet Codes / Files
 
 ## Literature Review / References (also on main page)
 - Reichert, M. et. al. "The Nuclear Reaction Network WinNet." ApJ 268(2), 28 (2023).
