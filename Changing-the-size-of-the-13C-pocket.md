@@ -63,9 +63,6 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
-# Colorblind-friendly colors (Color Universal Design)
-colors = ['#000000', '#E69F00', '#56B4E9', '#009E73', '#F0E442', '#0072B2']
-
 # List of files and labels
 files = [
     'finabsum_start.dat', 
@@ -83,33 +80,31 @@ labels = [
     r'$\frac{1}{2}$× $^{13}$C abundance',
     r'$\frac{1}{3}$× $^{13}$C abundance'
 ]
+colors = ['#000000', '#E69F00', '#56B4E9', '#009E73', '#F0E442', '#0072B2']
 
 fig, ax1 = plt.subplots(figsize=(10, 4))
 
-# Plot data on left (log) axis
+# Plotting the data
 for fname, label, color in zip(files, labels, colors):
     data = np.loadtxt(fname)
-    x = data[:, 0]  # A (mass number)
+    x = data[:, 0]  # A
     y = data[:, 2]  # X(A)
     ax1.plot(x, y, label=label, color=color)
 
-# Left y-axis: log scale
+# Making axes
 ax1.set_yscale('log')
 ax1.set_xlim(0, 300)
 ax1.set_ylim(1E-11, 1E1)
 ax1.set_xlabel('Mass number A')
 ax1.set_ylabel('Y(A)', color='black')
-
-# Right y-axis: linear scale from 0 to 1
 ax2 = ax1.twinx()
 ax2.set_ylim(0, 1)
 ax2.set_ylabel('X(A)', color='black')
 ax2.tick_params(axis='y', which='both', direction='in')
 
-# Legend and layout
+# Making legend and layout
 ax1.legend(loc='upper right', fontsize=8, frameon=True)
 plt.tight_layout()
 
-# Save figure to file
 plt.savefig('abundances.png', dpi=300)
 ```
