@@ -32,7 +32,16 @@ hd08:
 <img width="400" height="300" alt="sprocess_abundances_hd08" src="https://github.com/user-attachments/assets/8dc21928-d171-4487-bb91-6b0ce2480fed" />
 
 #### 2(b): creating the movie
-The four models were then converted into four different 
+The four models were then converted into four different animations showcasing the effect of the rate change on the propagation of nuclei up the nuclear chart. These four movies are shown below, again labeled by the particular reaction rate model used:
+
+cf88:
+https://github.com/user-attachments/assets/e9d16a7d-acb9-447c-934c-9c4f0415ca7c
+nacr:
+https://github.com/user-attachments/assets/e23b774f-2623-4e84-9eb4-955b5b549138
+gl12:
+https://github.com/user-attachments/assets/c8f08b81-ec1d-4400-bfd0-fa8bde8402e8
+hd08:
+https://github.com/user-attachments/assets/0596c3e6-da3b-4eb6-b528-048a76f0522a
 
 #### 2(c): any important modifications to note
 
