@@ -11,7 +11,7 @@ https://github.com/user-attachments/assets/5d3cb9f6-7641-4d30-bd90-429c0b608d7b
 <br>
 
 ## Increasing <sup>13</sup>C Abundance
-To compare, we raised the initial abundance of <sup>13</sup>C by a factor of 2. Mass had to be conserved in the input file, and so each abundance must sum to 1. To account for this change, we decreased the <sup>12</sup>C abundance by the same amount the <sup>13</sup>C abundance was increased. This was chosen because <sup>12</sup>C(p, γ)<sup>13</sup>N(β+)<sup>13</sup>C reaction necessitates that a higher <sup>13</sup>C abundance also correlates to a lower <sup>12</sup>C abundance. The reaction network for this change is shown below:
+To compare, we raised the initial abundance of <sup>13</sup>C by a factor of 2 in initab_C13pocket. Mass had to be conserved in the input file, and so each abundance must sum to 1. To account for this change, we decreased the <sup>12</sup>C abundance by the same amount the <sup>13</sup>C abundance was increased. This was chosen because <sup>12</sup>C(p, γ)<sup>13</sup>N(β+)<sup>13</sup>C reaction necessitates that a higher <sup>13</sup>C abundance also correlates to a lower <sup>12</sup>C abundance. The reaction network for this change is shown below:
 
 
 https://github.com/user-attachments/assets/be2938ed-a1ac-4240-8277-9580b847fedc
@@ -53,3 +53,4 @@ https://github.com/user-attachments/assets/bc53b792-3392-4bf7-8188-578184d06ece
 
 The figure below shows the differences in abundance for a given starting abundance of <sup>13</sup>C:
 <img width="3000" height="350" alt="abundances" src="https://github.com/user-attachments/assets/5256368d-3edc-4156-bd8d-667441b5336d" />
+It is easy to see that changing the initial abundance of <sup>13</sup>C not only affects the final abundances of species in the reaction network, but also changes the ratios of these elements. This makes sense, as a higher <sup>13</sup>C abundance means that there will be more available neutrons to capture, which will push the abundance fraction toward higher A nuclei. Similarly, a small <sup>13</sup>C abundance means lower numbers of available neutrons, which pushes the abundance fraction toward lower A nuclei. As expected, changing the initial abundance values does not significantly affect the network reaction pathway. 
