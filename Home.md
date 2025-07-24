@@ -1,7 +1,7 @@
 # PHysicists Attempting sImuLations Under a Restrictive Environment (PHAILURE)
 ### Sydney Coil, Chloe Jones, and Balázs Szányi
 
-## Introduction
+## Background: The s-process
 
 The competition between $\beta$-decay lifetimes and neutron capture cross sections affects the final nucleosynthesis abundances. When the series of slow neutron captures along a stable isotopic chain reaches a very long-lived, yet unstable, nucleus, the direction of propagation after this nucleus is highly sensitive to the neutron capture rates and the neutron flux of the environment. These are called 'waiting points' or 'branching points'.
 
