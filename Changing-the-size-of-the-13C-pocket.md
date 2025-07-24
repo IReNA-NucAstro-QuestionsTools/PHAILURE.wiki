@@ -49,4 +49,4 @@ https://github.com/user-attachments/assets/bc53b792-3392-4bf7-8188-578184d06ece
 ## Final Abundance Plot
 
 The figure below shows the differences in abundance for a given starting abundance of <sup>13</sup>C:
-<img width="3000" height="1200" alt="abundances" src="https://github.com/user-attachments/assets/5256368d-3edc-4156-bd8d-667441b5336d" />
+<img width="3000" height="200" alt="abundances" src="https://github.com/user-attachments/assets/5256368d-3edc-4156-bd8d-667441b5336d" />
