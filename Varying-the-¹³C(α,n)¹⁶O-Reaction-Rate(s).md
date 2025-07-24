@@ -1,7 +1,7 @@
 ## Introduction: Why vary the rate?
 The ¹³C(α,n)¹⁶O reaction is the primary source of neutrons for the main s-process in AGB stars. Any changes to the initial conditions of the stellar matter, such as the abundances (see a previous subsection in this Wiki), affects the amount of matter we have to work with; any variation in the rates of neutron production will affect how the neutron-capture nuclei evolve along the s-process path. In this portion, we have documented how changing the reaction rates which specifically control the neutron flux affects the final abundances and s-process evolution in the star.
 
-#### Which rates were varied?
+### Which rates were varied?
 Both the forward reaction rate ( ¹³C(α,n)¹⁶O , neutron production) and the reverse rate ( ¹⁶O(n,α)¹³C , neutron destruction) were modified in our simulations, using the JINA-REACLIB database. It is important to make sure that the monitored network of rates for alpha capture on ¹³C come from the same model library; otherwise, it would be difficult to conclude whether any changes came from the difference in rates or rather from other discrepancies in model structure. The original model of choice for WinNet was Guo et. al. (2012), nicknamed as 'gl12' in WinNet and JINA documentation, as well as the results referenced and shown on this page. A list of all four available reaction rate models and their abbreviations are:
    * 'gl12' -- Guo et. al. (2012)
    * 'hd08' -- Heil et. al. (2008)
@@ -9,8 +9,12 @@ Both the forward reaction rate ( ¹³C(α,n)¹⁶O , neutron production) and the
    * 'cf88' -- Caughlan, G. R. (1988)
 
 ## Methodology: Modifying the WinNet Code
+The general framework for an s-process simulation using an AGB star exists in WinNet, called 'Example_AGB_cescutti', using the astrophysical model framework and initial abundances from G. Cescutti et. al. (2018). We did not modify or change any initial conditions (other than the 13C initial abundance, see the Wiki subpage on this). One portion of the simulation which was modified (removed) was the thermal pulse (TP) portion. This was largely due to the difficulties seen by all three of our WinNet programs in running the two portions of the simulation together. 
+
+The first step was to open the data file containing the reaction rates and manually change the rate parameters. The reaction rates are calculated obtained from JINA-REACLIB online. 
 
 ## Results: Movies and Plots
+
 
 ## Conclusions
 This portion of the project confirmed what we expected: the rates reported in JINA-REACLIB do not cause significant variations in the s-process path. The higher-A nuclei have slight differences in their final abundances; however, these changes are minimal (within the same order of magnitude, as can be seen from Figure ##). What greatly impacted the final evolution of matter was changing both the rate and the initial 13C abundance, as can be seen from Figure ##. It can be concluded, therefore, that the particular initial density of matter in the stellar environment has a greater impact on the evolution of the s-process than the reaction rate variations for the primary production and destruction mechanisms of neutrons in AGB stars.
