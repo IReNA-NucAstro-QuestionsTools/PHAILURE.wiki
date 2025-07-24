@@ -1,1 +1,3 @@
-blah blah blah testing
+## Why vary the rate?
+
+## 
