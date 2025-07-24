@@ -54,3 +54,62 @@ https://github.com/user-attachments/assets/bc53b792-3392-4bf7-8188-578184d06ece
 The figure below shows the differences in abundance for a given starting abundance of <sup>13</sup>C:
 <img width="3000" height="350" alt="abundances" src="https://github.com/user-attachments/assets/5256368d-3edc-4156-bd8d-667441b5336d" />
 It is easy to see that changing the initial abundance of <sup>13</sup>C not only affects the final abundances of species in the reaction network, but also changes the ratios of these elements. This makes sense, as a higher <sup>13</sup>C abundance means that there will be more available neutrons to capture, which will push the abundance fraction toward higher A nuclei. Similarly, a small <sup>13</sup>C abundance means lower numbers of available neutrons, which pushes the abundance fraction toward lower A nuclei. As expected, changing the initial abundance values does not significantly affect the network reaction pathway. 
+
+This abundance plot was created using make_abundance.py:
+
+```python
+import numpy as np
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+
+# Colorblind-friendly colors (Color Universal Design)
+colors = ['#000000', '#E69F00', '#56B4E9', '#009E73', '#F0E442', '#0072B2']
+
+# List of files and labels
+files = [
+    'finabsum_start.dat', 
+    'finabsum_double.dat', 
+    'finabsum_triple.dat', 
+    'finabsum_ten.dat', 
+    'finabsum_half.dat', 
+    'finabsum_third.dat'
+]
+labels = [
+    '1× $^{13}$C abundance',
+    '2× $^{13}$C abundance',
+    '3× $^{13}$C abundance',
+    '10× $^{13}$C abundance',
+    r'$\frac{1}{2}$× $^{13}$C abundance',
+    r'$\frac{1}{3}$× $^{13}$C abundance'
+]
+
+fig, ax1 = plt.subplots(figsize=(10, 4))
+
+# Plot data on left (log) axis
+for fname, label, color in zip(files, labels, colors):
+    data = np.loadtxt(fname)
+    x = data[:, 0]  # A (mass number)
+    y = data[:, 2]  # X(A)
+    ax1.plot(x, y, label=label, color=color)
+
+# Left y-axis: log scale
+ax1.set_yscale('log')
+ax1.set_xlim(0, 300)
+ax1.set_ylim(1E-11, 1E1)
+ax1.set_xlabel('Mass number A')
+ax1.set_ylabel('Y(A)', color='black')
+
+# Right y-axis: linear scale from 0 to 1
+ax2 = ax1.twinx()
+ax2.set_ylim(0, 1)
+ax2.set_ylabel('X(A)', color='black')
+ax2.tick_params(axis='y', which='both', direction='in')
+
+# Legend and layout
+ax1.legend(loc='upper right', fontsize=8, frameon=True)
+plt.tight_layout()
+
+# Save figure to file
+plt.savefig('abundances.png', dpi=300)
+```
