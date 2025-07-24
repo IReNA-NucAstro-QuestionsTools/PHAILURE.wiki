@@ -13,7 +13,7 @@ To show how this reaction calculation changes, we first present the preliminary 
 
 https://github.com/user-attachments/assets/da88020e-2d61-4140-9731-acad4a94e28b
 
-More in-depth individual changes can be reviewed under their respective changes. Here, we present the most dramatic change to the network calculation, which includes an increase to the <sup>13</sup>C abundance by a factor of 3 and using the JINA Reaclib rate found in cf88. This reaction rate (outlined in more detail in the "Varying the <sup>13</sup>C(α,n)<sup>16</sup>O Reaction Rate(s)" page) resulted in the most drastic network change from the network we were given, in addition to also being the oldest reaction rate used. The resulting network calculation is as follows:
+More in-depth individual changes can be reviewed under their respective changes. Here, we present the most dramatic change to the network calculation, which includes an increase to the <sup>13</sup>C abundance by a factor of 3 and using the JINA-REACLIB rate found in cf88. This reaction rate (outlined in more detail in the "Varying the <sup>13</sup>C(α,n)<sup>16</sup>O Reaction Rate(s)" page) resulted in the most drastic network change from the network we were given, in addition to also being the oldest reaction rate used. The resulting network calculation is as follows:
 
 https://github.com/user-attachments/assets/d6ac39ac-92b6-4c67-a8a3-374ce8cfcb1e
 
