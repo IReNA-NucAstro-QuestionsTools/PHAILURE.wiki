@@ -19,7 +19,12 @@ The first step was to open the data file containing the reaction rates and manua
 As noted previously, both the forward and reverse reaction rates for the production of neutrons from 13C were modified. All four possible model libraries within REACLIB were used, independently, to observe the effects on the resulting network. 
 
 ### Step 2: Simulations with WinNet
-#### 2(a): creating the plots
+#### 2(a): Creating the Plots
+Because the TP portion of the AGB simulation was removed, the generic 'Plot_me.py' file that was created by running the simulation needed to be modified to remove any references to this data. Due to the fact that all three of our computers are Mac machines as well, some modifications were added to the script to make plots that could be saved outside of Docker rather than viewed live in the container. The generated plots compare the initial mass fraction to the final mass fractions generated (a) from WinNet to (b) from Cescutti et. al. (2018) data. For the four model parameters, these plots are shown below:
+[sprocess_abundances_gl12.pdf](https://github.com/user-attachments/files/21417792/sprocess_abundances_gl12.pdf)
+[sprocess_abundances_nacr.pdf](https://github.com/user-attachments/files/21417795/sprocess_abundances_nacr.pdf)
+[sprocess_abundances_cf88.pdf](https://github.com/user-attachments/files/21417798/sprocess_abundances_cf88.pdf)
+[sprocess_abundances_hd08.pdf](https://github.com/user-attachments/files/21417797/sprocess_abundances_hd08.pdf)
 
 #### 2(b): creating the movie
 
