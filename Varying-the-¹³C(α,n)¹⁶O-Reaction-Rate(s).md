@@ -84,3 +84,4 @@ branch stars." A&A, 697, A48 (2025).
 - Heil et. al. "The 13C(α, n) reaction and its role as a neutron source for the s process." PRC78, 025803 (2008).
 - Guo et. al. "NEW DETERMINATION OF THE 13C(α,n)16O REACTION RATE AND ITS INFLUENCE ON THE s-PROCESS NUCLEOSYNTHESIS IN AGB STARS." ApJ 756 193 (2012)
 - JINA Reaclib database: [Cyburt et al., ApJS 189 (2010) 240](http://iopscience.iop.org/0067-0049/189/1/240).
+- Thielemann, F.-K. "Thermonuclear reaction rates from statistical model calculations." Advances in nuclear astrophysics; Proceedings of the Second IAP Workshop, Paris, France, July 7-11, 1986
