@@ -9,7 +9,7 @@ Both the forward reaction rate ( ¹³C(α,n)¹⁶O , neutron production) and the
    * 'cf88' -- Caughlan, G. R. (1988)
 
 ## Methodology: Modifying the WinNet Code
-The general framework for an _s_-process simulation using an AGB star exists in WinNet, called 'Example_AGB_cescutti', using the astrophysical model framework and initial abundances from G. Cescutti et. al. (2018). We did not modify or change any initial conditions (other than the $\mathrm{^{13}C}$ initial abundance, see the Wiki subpage on this). One portion of the simulation which was modified (removed) was the thermal pulse (TP) portion. This was largely due to the difficulties seen by all three of our WinNet programs in running the two portions of the simulation together. 
+The general framework for an _s_-process simulation using an AGB star exists in WinNet, called 'Example_AGB_cescutti', using the astrophysical model framework and initial abundances from G. Cescutti et. al. (2018). We did not modify or change any initial conditions (other than the <sup>13</sup>C initial abundance, see the Wiki subpage on this). One portion of the simulation which was modified (removed) was the thermal pulse (TP) portion. This was largely due to the difficulties seen by all three of our WinNet programs in running the two portions of the simulation together. 
 
 ### Step 1 - Modifying The Reaction Rates
 The first step was to open the data file containing the reaction rates and manually change the rate parameters. The reaction rates are obtained from JINA-REACLIB online and were calculated using the equation below (Thielemann et. al. 1986):
@@ -62,7 +62,7 @@ The most interesting thing to note is that the oldest data (cf88, from 1988) is 
 ### Step 4: Putting It All Together: Initial Abundances and Reaction Rates
 We decided next to combine the two variations we made to the WinNet AGB simulation (initial abundances and reaction rates). The goal here is to see how this would affect the final animation when compared to the initial, unmodified, example animation from WinNet. These movies are found on the home page of the Wiki, with an explanation as to the findings and conclusions drawn. Below is a plot showcasing the effect of changing the initial 13C abundance by a factor of 3x and 1/3x for the REACLIB model with the most deviation (cf88 from 1988). 
 
-<img width="1400" height="500" alt="changeAbundance_cf88_zoomed" src="https://github.com/user-attachments/assets/35022a58-f76b-4c24-a000-8b26b0015063" />
+<img width="1200" height="500" alt="changeAbundance_cf88_zoomed" src="https://github.com/user-attachments/assets/35022a58-f76b-4c24-a000-8b26b0015063" />
 
 There is more obvious change at both extremes in mass number. When the initial abundance is tripled from the original value given by Cescutti et. al. (2018), we see that the _s_-process propagates towards higher abundances with heavier isotopes, which makes sense to us because the amount of neutrons present in the AGB environment increases and hence the neutron capture probability goes up. When the initial abundance is cut to a third of what it was originally, we see that the _s_-process does not generate as many high-A nuclei, which also makes sense using the inverse of the previous argument. 
 
