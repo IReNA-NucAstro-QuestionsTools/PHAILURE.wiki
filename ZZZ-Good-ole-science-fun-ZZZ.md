@@ -19,13 +19,14 @@ It appears that the doubling of the rate completely erased all <sup>138</sup>Ba 
 
 <img width="420" height="310" alt="sprocess_88Sr" src="https://github.com/user-attachments/assets/54b9022c-3fd0-4b1f-8b28-40af60b5108f" />
 
-### <sup>64</sup>Ni and <sup>56</sup>Fe
+### <sup>56</sup>Fe and <sup>64</sup>Ni
 Cescutti et. al. (2018) highlighted these two nuclei as important to the overall abundance patterns they observed. The resulting graphs for increasing the neutron capture reaction rates are shown below, with Fe on the left and Ni on the right.
 
 <img width="420" height="310" alt="sprocess_56Fe" src="https://github.com/user-attachments/assets/37e3ec3f-ce49-404a-9616-31f5b5356c2d" />
-<img width="420" height="310" alt="sprocess_64Ni" src="https://github.com/user-attachments/assets/0c0dd91a-c039-4b79-a5a2-2df09ac4b098" />
 
 The <sup>56</sup>Fe a<sub>0</sub> parameter was changed from 3.58E+1 to 3.85E+1. We can see that this change greatly impacts the abundance pattern both immediately following and then further up in mass as well. We believe this makes sense because <sup>56</sup>Fe is a seed nucleus for the _s_ process; when its rate is increased and it is burned more quickly, so are the isotopes that most closely follow it up the chain. The bottleneck reactions around the first peak act as a guardian for the remaining nucleosynthesis, and the abundances have a chance to build back to the amount that they were before the <sup>56</sup>Fe neutron capture rate was changed (in orange). Then, the heavy isotope abundances are also less by comparison due to **some reason**
+
+<img width="420" height="310" alt="sprocess_64Ni" src="https://github.com/user-attachments/assets/0c0dd91a-c039-4b79-a5a2-2df09ac4b098" />
 
 <sup>64</sup>Ni is an r-only isotope at the end of its isotopic chain. So changing its rate, we hypothesized, should have minimal effect on the propagation. And it appears that that is true; however, then, we are unsure why the Cescutti et. al. paper highlighted this reaction as important for the _s_ process. A mystery to dive into later...
 
