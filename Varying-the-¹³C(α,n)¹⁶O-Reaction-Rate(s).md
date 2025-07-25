@@ -1,5 +1,5 @@
 ## Introduction: Why vary the rate?
-The ¹³C(α,n)¹⁶O reaction is the primary source of neutrons for the main _s_ process in AGB stars. Any changes to the initial conditions of the stellar matter, such as the abundances (see page "Changing the size of the $^{13}C$ pocket"), affects the amount of matter we have to work with; any variation in the rates of neutron production will affect how the neutron-capture nuclei evolve along the _s_-process path. In this portion, we have documented how changing the reaction rates which specifically control the neutron flux affects the final abundances and _s_-process evolution in the star.
+The ¹³C(α,n)¹⁶O reaction is the primary source of neutrons for the main _s_ process in AGB stars. Any changes to the initial conditions of the stellar matter, such as the abundances (see page "Changing the size of the $\mathrm{^{13}C}$ pocket"), affects the amount of matter we have to work with; any variation in the rates of neutron production will affect how the neutron-capture nuclei evolve along the _s_-process path. In this portion, we have documented how changing the reaction rates which specifically control the neutron flux affects the final abundances and _s_-process evolution in the star.
 
 ### Which rates were varied?
 Both the forward reaction rate ( ¹³C(α,n)¹⁶O , neutron production) and the reverse rate ( ¹⁶O(n,α)¹³C , neutron destruction) were modified in our simulations, using the JINA-REACLIB database. It is important to make sure that the monitored network of rates for ¹³C(α,n)¹⁶O and ¹⁶O(n,α)¹³C come from the same model library; otherwise, it would be difficult to conclude whether any changes came from the difference in rates or rather from other discrepancies in model structure. The original model of choice for WinNet was Guo et. al. (2012), labeled as 'gl12' in WinNet and JINA documentation, as well as the results referenced and shown on this page. A list of all four available reaction rate models and their abbreviations are:
@@ -9,14 +9,14 @@ Both the forward reaction rate ( ¹³C(α,n)¹⁶O , neutron production) and the
    * 'cf88' -- Caughlan, G. R. (1988)
 
 ## Methodology: Modifying the WinNet Code
-The general framework for an _s_-process simulation using an AGB star exists in WinNet, called 'Example_AGB_cescutti', using the astrophysical model framework and initial abundances from G. Cescutti et. al. (2018). We did not modify or change any initial conditions (other than the $^{13}C$ initial abundance, see the Wiki subpage on this). One portion of the simulation which was modified (removed) was the thermal pulse (TP) portion. This was largely due to the difficulties seen by all three of our WinNet programs in running the two portions of the simulation together. 
+The general framework for an _s_-process simulation using an AGB star exists in WinNet, called 'Example_AGB_cescutti', using the astrophysical model framework and initial abundances from G. Cescutti et. al. (2018). We did not modify or change any initial conditions (other than the $\mathrm{^{13}C}$ initial abundance, see the Wiki subpage on this). One portion of the simulation which was modified (removed) was the thermal pulse (TP) portion. This was largely due to the difficulties seen by all three of our WinNet programs in running the two portions of the simulation together. 
 
 ### Step 1 - Modifying The Reaction Rates
 The first step was to open the data file containing the reaction rates and manually change the rate parameters. The reaction rates are obtained from JINA-REACLIB online and were calculated using the equation below (Thielemann et. al. 1986):
 <p align="center">
   <img src="https://github.com/user-attachments/assets/7bc63062-b75c-4e98-9632-efa36f85a39b" alt="Screenshot" width="400" />
 </p>
-As noted previously, both the forward and reverse reaction rates for the production of neutrons from $^{13}C$ were modified. All four possible model libraries within REACLIB were used, independently, to observe the effects on the resulting network. 
+As noted previously, both the forward and reverse reaction rates for the production of neutrons from $\mathrm{^{13}C}$ were modified. All four possible model libraries within REACLIB were used, independently, to observe the effects on the resulting network. 
 
 ### Step 2: Simulations with WinNet
 #### 2(a): Creating the Plots
@@ -55,7 +55,7 @@ A separate Jupyter notebook (.ipynb file and relevant .dat files included in thi
 
 <img width="1400" height="500" alt="allFourRates_zoomed_panel" src="https://github.com/user-attachments/assets/e6a50e08-cb1d-4872-9aee-12f641d2a42f" />
 
-It is easy to see the effect on the A = 13 region of the chart when the ¹³C(α,n)¹⁶O / ¹⁶O(n,α¹³C rate(s) varied; however, the majority of the lower-A isotopes were fairly consistent across models. The high-A nuclei do show slight model-dependent fluctuations, but nothing that is of huge consequence. This makes sense to us, because all we have modified on this portion of the project so far is the rate of consumption (or production) of 13C rather than the initial abundance. 
+It is easy to see the effect on the A = 13 region of the chart when the ¹³C(α,n)¹⁶O / ¹⁶O(n,α¹³C rate(s) varied; however, the majority of the lower-A isotopes were fairly consistent across models. The high-A nuclei do show slight model-dependent fluctuations, but nothing that is of huge consequence. This makes sense to us, because all we have modified on this portion of the project so far is the rate of consumption (or production) of $\mathrm{^{13}C}$ rather than the initial abundance. 
 
 The most interesting thing to note is that the oldest data (cf88, from 1988) is also the rate that had the most significant change: relative under-production of high-A isotopes compared to the newer models. This rate is also the lowest of the four REACLIB database rates for the ¹³C(α,n)¹⁶O reaction, and having a lower rate of production of neutrons would result in a lower total abundance of heavier-mass nuclei.
 
