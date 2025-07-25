@@ -39,7 +39,7 @@ https://github.com/user-attachments/assets/e2c655af-4044-415a-add4-a8a8b6723e17
 
 The reaction network only makes it to the N=82 shell closure and no further. Cool!
 <br>
-Here is the movie, including neutrino interactions.
+Here is the movie, including neutrino interactions. We also recognize that the neutrino interactions file in WinNet is formulated for _r_ process nucleosynthesis, and any neutrinos within an AGB star would definitely not ever see the outside of the star, but it was fun to try...
 
 https://github.com/user-attachments/assets/c66e2a97-a5a2-4a48-a6c7-4e289d348c55
 
