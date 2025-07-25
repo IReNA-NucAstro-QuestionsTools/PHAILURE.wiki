@@ -28,7 +28,7 @@ The <sup>56</sup>Fe a<sub>0</sub> parameter was changed from 3.58E+1 to 3.85E+1.
 
 <img width="420" height="310" alt="sprocess_64Ni" src="https://github.com/user-attachments/assets/0c0dd91a-c039-4b79-a5a2-2df09ac4b098" />
 
-<sup>64</sup>Ni is an r-only isotope at the end of its isotopic chain. So changing its rate, we hypothesized, should have minimal effect on the propagation. And it appears that that is true; however, then, we are unsure why the Cescutti et. al. paper highlighted this reaction as important for the _s_ process. A mystery to dive into later...
+<sup>64</sup>Ni is an r-only isotope at the end of its isotopic chain. So changing its rate, we hypothesized, should have minimal effect on the propagation. And it appears that that is true; however, then, we are unsure why the Cescutti et. al. (2018) paper highlighted this reaction as important for the _s_ process. A mystery to dive into later...
 
 
 ## Extra Movies . . .
