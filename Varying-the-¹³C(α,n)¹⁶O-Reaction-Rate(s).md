@@ -16,7 +16,7 @@ The first step was to open the data file containing the reaction rates and manua
 <p align="center">
   <img src="https://github.com/user-attachments/assets/7bc63062-b75c-4e98-9632-efa36f85a39b" alt="Screenshot" width="400" />
 </p>
-As noted previously, both the forward and reverse reaction rates for the production of neutrons from $\mathrm{^{13}C}$ were modified. All four possible model libraries within REACLIB were used, independently, to observe the effects on the resulting network. 
+As noted previously, both the forward and reverse reaction rates for the production of neutrons from <sup>13</sup>C were modified. All four possible model libraries within REACLIB were used, independently, to observe the effects on the resulting network. 
 
 ### Step 2: Simulations with WinNet
 #### 2(a): Creating the Plots
