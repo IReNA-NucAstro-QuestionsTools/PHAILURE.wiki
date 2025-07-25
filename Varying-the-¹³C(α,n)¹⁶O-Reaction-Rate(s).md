@@ -12,7 +12,7 @@ Both the forward reaction rate ( ¹³C(α,n)¹⁶O , neutron production) and the
 The general framework for an _s_-process simulation using an AGB star exists in WinNet, called 'Example_AGB_cescutti', using the astrophysical model framework and initial abundances from G. Cescutti et. al. (2018). We did not modify or change any initial conditions (other than the 13C initial abundance, see the Wiki subpage on this). One portion of the simulation which was modified (removed) was the thermal pulse (TP) portion. This was largely due to the difficulties seen by all three of our WinNet programs in running the two portions of the simulation together. 
 
 ### Step 1 - Modifying The Reaction Rates
-The first step was to open the data file containing the reaction rates and manually change the rate parameters. The reaction rates are obtained from JINA-REACLIB online and were calculated using the equation below (Cyburt et. al., Szányi et. al.):
+The first step was to open the data file containing the reaction rates and manually change the rate parameters. The reaction rates are obtained from JINA-REACLIB online and were calculated using the equation below (Thielemann et. al. 1986):
 <p align="center">
   <img src="https://github.com/user-attachments/assets/7bc63062-b75c-4e98-9632-efa36f85a39b" alt="Screenshot" width="400" />
 </p>
