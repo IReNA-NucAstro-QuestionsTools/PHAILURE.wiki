@@ -20,7 +20,7 @@ It appears that the doubling of the rate completely erased all <sup>138</sup>Ba 
 <img width="420" height="310" alt="sprocess_88Sr" src="https://github.com/user-attachments/assets/54b9022c-3fd0-4b1f-8b28-40af60b5108f" />
 
 ### <sup>56</sup>Fe and <sup>64</sup>Ni
-Cescutti et. al. (2018) highlighted these two nuclei as important to the overall abundance patterns they observed. The resulting graphs for increasing the neutron capture reaction rates are shown below, with Fe on the left and Ni on the right.
+Cescutti et. al. (2018) highlighted these two nuclei as important to the overall abundance patterns they observed. The resulting graphs for increasing the neutron capture reaction rates are shown below, <sup>56</sup>Fe first followed by <sup>64</sup>Ni.
 
 <img width="420" height="310" alt="sprocess_56Fe" src="https://github.com/user-attachments/assets/37e3ec3f-ce49-404a-9616-31f5b5356c2d" />
 
